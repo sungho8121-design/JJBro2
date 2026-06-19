@@ -52,5 +52,5 @@ def get_shorts_data(channel_url):
 if __name__ == "__main__":
     # 💡 연습하고 싶으신 유튜브 채널 주소를 아래에 넣으시면 됩니다.
     # 예시로 임의의 주소를 넣어두었습니다.
-    MY_CHANNEL = "https://www.youtube.com/@YouTube" 
+    MY_CHANNEL = https://youtube.com/shorts/z0Da7X7b0FU?feature=share
     get_shorts_data(MY_CHANNEL)
